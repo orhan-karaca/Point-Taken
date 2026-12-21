@@ -1,6 +1,6 @@
 # Point Taken
 
-[Watch the Point Taken demo](https://www.youtube.com/watch?v=-Ugn2zZRDoc)
+[Watch the Point Taken demo](https://youtu.be/w-wck4tHEDs)
 
 ## Running Point Taken
 
