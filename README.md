@@ -221,7 +221,7 @@ Soni, Sachin. “Basics of Pillow Library in Python.” *Medium*, 12 May 2023, [
 The code in this project was written by me. ChatGPT was used as a support tool to improve parts of the implementation, as described below. I reviewed, tested, and edited all AI-suggested code before including it.
 
 **Code (written by me, improved with AI help)**
-- **Mouse click detection and scrollable chat history** (`panel.py`): I wrote the initial implementation. ChatGPT was used to suggest improvements to [e.g. the scroll offset logic and click boundary checks].
+- **Mouse click detection, scrollable chat history and portrait reactions** (`panel.py`): I wrote the initial implementation. ChatGPT was used to suggest improvements to [e.g. the scroll offset logic and click boundary checks].
 - **Admin panel for playtesting and debugging** (`panel/admin`): I designed and wrote the panel. ChatGPT was used to help [e.g. debug input handling and simplify the code].
 
 **Content (generated with AI)**
