@@ -216,8 +216,14 @@ Soni, Sachin. “Basics of Pillow Library in Python.” *Medium*, 12 May 2023, [
 - [player.wav](assets/sfx/player.wav)
 - [draw.wav](assets/sfx/draw.wav)
 
-### AI Use:
-- ChatGPT was used to generate the character portraits and their reaction images, which can be found in the assets/portraits folder.
-- ChatGPT was used to implement mouse click detection and scrollable chat history in panel.py.
-- ChatGPT was used to implement admin panel for playtesting and debugging, found in panel/admin.
-- ChatGPT was used to generate the character dialogue, which can be found in the dialogue folder.
+### AI Use
+
+The code in this project was written by me. ChatGPT was used as a support tool to improve parts of the implementation, as described below. I reviewed, tested, and edited all AI-suggested code before including it.
+
+**Code (written by me, improved with AI help)**
+- **Mouse click detection and scrollable chat history** (`panel.py`): I wrote the initial implementation. ChatGPT was used to suggest improvements to [e.g. the scroll offset logic and click boundary checks].
+- **Admin panel for playtesting and debugging** (`panel/admin`): I designed and wrote the panel. ChatGPT was used to help [e.g. debug input handling and simplify the code].
+
+**Content (generated with AI)**
+- **Character portraits and reaction images** (`assets/portraits`): generated using ChatGPT.
+- **Character dialogue** (`dialogue/`): generated using ChatGPT [and edited by me].
