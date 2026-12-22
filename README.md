@@ -224,6 +224,7 @@ The code in this project was written by me. ChatGPT was used as a support tool t
 - **Mouse click detection, scrollable chat history and portrait reactions** (`panel.py`): I wrote the initial implementation. ChatGPT was used to suggest improvements to [e.g. the scroll offset logic and click boundary checks].
 - **Admin panel for playtesting and debugging** (`panel/admin`): I designed and wrote the panel. ChatGPT was used to help [e.g. debug input handling and simplify the code].
 - **Round Logic: moving between rounds and keeping track of current round** (`debate.py`): I wrote the initial implementation, ChatGPT was used to make further improvements.
+- **Menu: showing topic beside portrait, locked debate logic** (`menu.py`): I wrote the initial implementation. ChatGPT was used to make further improvements.
 
 **Content (generated with AI)**
 - **Character portraits and reaction images** (`assets/portraits`): generated using ChatGPT.
